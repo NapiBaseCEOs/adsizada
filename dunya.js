@@ -1,4 +1,4 @@
-// Adsız Ada: dünya üreteci.
+// Uyanış Adası: dünya üreteci.
 // Harita dosya olarak inmez. Aynı tohum her telefonda aynı dünyayı üretir.
 export const B = 4096;        // dünyanın bir kenarı, metre
 export const N = 1024;        // yükseklik ızgarası
@@ -7,7 +7,7 @@ export const V = N + 1;
 
 // Adalar: merkez, yarıçaplar, dönüş, tür
 export const ADALAR = [
-  { x: -140, z: 60, a: 860, b: 660, d: .32, t: 'ana', ad: 'Adsız Ada' },
+  { x: -140, z: 60, a: 860, b: 660, d: .32, t: 'ana', ad: 'Uyanış Adası' },
   { x: 1190, z: -640, a: 430, b: 340, d: -.5, t: 'maden', ad: 'Maden adası' },
   { x: 1230, z: 470, a: 350, b: 270, d: .7, t: 'kurak', ad: 'Kurak ada' },
   { x: 470, z: 1270, a: 400, b: 280, d: .1, t: 'tarim', ad: 'Bereketli ada' },

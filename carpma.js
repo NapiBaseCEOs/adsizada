@@ -1,4 +1,4 @@
-// Adsız Ada: çarpma alanı. Gördüğün neyse seni durduran odur: her katının yeri kendi modelinden çıkarılır.
+// Uyanış Adası: çarpma alanı. Gördüğün neyse seni durduran odur: her katının yeri kendi modelinden çıkarılır.
 // Dünya 16 metrelik parçalara bölünür. Parça ilk gerektiğinde kurulur: 20 cm'lik gözlerde katı, çatı yüksekliği, basılacak yüz ve en yakın katıya uzaklık.
 export const GOZ = .2, PB = 16, PN = 80, MENZIL = 2; const YAR = 2048, PS = 256, YOK = -1e4, KY = 63; // KY: uzaklık bir baytta durur
 const ALT = .30, UST = 1.65; // dizin altındaki taşa basılır, başın üstündeki saçağın altından geçilir

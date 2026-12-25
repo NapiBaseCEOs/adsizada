@@ -1,4 +1,4 @@
-// Adsız Ada: oyunun çekirdeği. Dünya dunya.js'te üretilir; doga, yapi ve insan çizer; arayuz ekranları açar; burada yaşanır.
+// Uyanış Adası: oyunun çekirdeği. Dünya dunya.js'te üretilir; doga, yapi ve insan çizer; arayuz ekranları açar; burada yaşanır.
 import { THREE, EK, U, DB, YARICAP, YC, yaricapKur, KAT, dokulariYukle, dunyaDokulari, gunIsigi, kaliteTanim, kadrajKur, kadrajda, isikKur, ayiklaHepsi } from './temel.js';
 import { gpuAc } from './wgpu.js';
 import { araziYakin, araziUzak, araziPisir, denizKur, gokKur, bulutKur, Parcacik, Yer, TEMAS, IZ, HALKA, HEDEF, DALGA, DAMLA, Yagmur, Orman, UzakGolge, agacYukle, Ot } from './doga.js';

@@ -1,4 +1,4 @@
-// Adsız Ada: ortak ışık, gölge, gezegen eğriliği ve doku takımı.
+// Uyanış Adası: ortak ışık, gölge, gezegen eğriliği ve doku takımı.
 import * as THREE from './three.module.min.js';
 THREE.ColorManagement.enabled = false;
 export { THREE };
